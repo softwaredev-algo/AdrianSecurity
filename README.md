@@ -11,7 +11,7 @@
 <p align="center"><b>+35% detection accuracy · 4x more nuanced attacks caught</b> vs behaviour-only monitoring (<a href="https://arxiv.org/pdf/2503.11926">OpenAI &amp; DeepMind research</a>)</p>
 
 <p align="center">
-  <a href="https://github.com/secureagentics/Adrian/stargazers"><img src="https://img.shields.io/github/stars/secureagentics/Adrian?style=social" alt="Stars" /></a>
+  <a href="https://github.com/secureagentics/Adrian-OSS/stargazers"><img src="https://img.shields.io/github/stars/secureagentics/Adrian?style=social" alt="Stars" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/licence-Apache--2.0-blue.svg" alt="Licence" /></a>
   <a href="https://app.adrian.secureagentics.ai/"><img src="https://img.shields.io/badge/Dashboard-Sign%20Up-22C55E" alt="Dashboard" /></a>
   <a href="https://pypi.org/project/adrian-sdk/"><img src="https://img.shields.io/pypi/v/adrian-sdk.svg" alt="PyPI" /></a>
@@ -55,7 +55,7 @@ Classifiers trained on prompt-injection datasets only catch what they have seen 
 
 ## Quickstart
 
-> **Want the stupidly simple, 60-second hands-off install?** Feed your coding agent (Claude, Codex, Cursor, etc.) this file: [GET_STARTED_AI_GUIDE.md](https://github.com/secureagentics/Adrian/blob/main/GET_STARTED_AI_GUIDE.md). It will walk you through the installation process ([video guide here](https://youtu.be/7vYjeGxY8to)). Always review instructions manually.
+> **Want the stupidly simple, 60-second hands-off install?** Feed your coding agent (Claude, Codex, Cursor, etc.) this file: [GET_STARTED_AI_GUIDE.md](https://github.com/secureagentics/Adrian-OSS/blob/main/GET_STARTED_AI_GUIDE.md). It will walk you through the installation process ([video guide here](https://youtu.be/7vYjeGxY8to)). Always review instructions manually.
 
 The next fastest way to try Adrian is the managed dashboard at [app.adrian.secureagentics.ai](https://app.adrian.secureagentics.ai). Sign-up takes a minute and there is nothing to install beyond the SDK. To run Adrian on your own infrastructure instead, jump to [Self-hosting](#self-hosting) below.
 
@@ -119,7 +119,7 @@ Adrian supports entirely offline, data sovereign deployments using just a handfu
 1. **Clone:**
 
    ```
-   git clone https://github.com/secureagentics/Adrian
+   git clone https://github.com/secureagentics/Adrian-OSS
    cd Adrian
    ```
 
